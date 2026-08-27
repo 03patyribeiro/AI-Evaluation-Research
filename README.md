@@ -38,5 +38,5 @@ Human evaluation is the pillar of ethical and functional AI. Refining these inte
 ---
 
 ## 👤 Author
-**Patrícia de Cássia Ribeiro dos Santos** *QA Analyst in Training | Customer Service Specialist* https://www.linkedin.com/in/patr%C3%ADcia-ribeiro-474802146/recent-activity/all/ AI-Evaluation-Research
+**Patrícia Ribeiro** *QA Analyst in Training | Customer Service Specialist* https://www.linkedin.com/in/patr%C3%ADcia-ribeiro-474802146/recent-activity/all/ AI-Evaluation-Research
 Technical article and research on AI Evaluation and QA.
